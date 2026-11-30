@@ -1,52 +1,57 @@
-# Marlon Estuardo Alvarado Kuckling
+# UniCert.AI
 
-**Ingeniero Industrial (UVEG, México) · Estudiante de último año de Derecho · Guatemala**
+**Del acta en PDF al certificado verificable con QR.**
 
-Construyo herramientas de bajo costo que resuelven problemas reales en Guatemala: certificación académica, agua, café, clima y astronomía. Todo abierto, todo con datos reales.
+## El problema
 
-- 📍 Gualán, Zacapa, Guatemala
-- 🎓 Ingeniero Industrial — Universidad Virtual del Estado de Guanajuato (UVEG), México
-- ⚖️ Estudiante de último año de Derecho — Ciencias Jurídicas y Sociales
-- 🔭 Mentor NASA Space Apps Jalapa · Padrino de Clubes de Ciencias (SENACYT)
-- 📫 Abierto a oportunidades en tecnología, soporte IT y redes
+En la universidad, la emisión de certificaciones académicas se hace a mano: revisar actas, transcribir notas, emitir certificados uno por uno. Es un proceso lento y propenso a errores.
 
-## Proyectos
+## La solución
 
-### 🎓 UniCert.AI
-Automatización de la certificación académica: OCR de actas, revisión humana y certificado en PDF con QR verificable. Tesis sobre la Ley de Firmas Electrónicas de Guatemala (Decreto 47-2008). *(Proyecto de tesis. El código es privado.)*
-- Repo: https://github.com/kuckling/unicert-ai
+UniCert.AI automatiza ese proceso: lee el acta, un revisor humano la verifica y el sistema emite el certificado en PDF con un código QR que cualquiera puede verificar.
 
-### 💧 Aqua'ja — Tamizaje de agua con microscopio
-Detección de problemas visibles en el agua con el microscopio del celular. Funciona en el navegador, sin instalar nada.
-- ▶️ **Probar demo:** https://kuckling.github.io/aqua-ja/
-- Repo: https://github.com/kuckling/aqua-ja
+### 1. Subir el acta
 
-### ☕ Kape'ja — Tamizaje de enfermedades de la hoja de café
-Diagnóstico de roya, antracnosis, mancha de hierro y ojo de gallo con el celular. 100% offline.
+![Subir el acta](imagenes/01-subir-acta.png)
 
-### 🌱 AgriOpex — Simulador de agricultura en ambiente controlado
-Simula mantener vivas las variables óptimas de un cultivo en un biodomo en ambientes extremos: el Corredor Seco (Gualán, Zacapa) o Marte. Datos reales de mis estaciones EBC + satélites NASA POWER / MERRA-2.
-- ▶️ **Probar demo:** https://kuckling.github.io/agri-opex-simulato/
-- Repo: https://github.com/kuckling/agri-opex-simulato
+Se sube el acta en PDF y el sistema extrae los datos: estudiante, curso y notas.
 
-### 🔭 Astro-Clima — Tablero de clima para observación astronómica
-Datos de la estación meteorológica propia + pronóstico Open-Meteo: riesgo de rocío, tendencia de presión, nubes nocturnas y veredicto de observación. Hecho para el Observatorio El Arado, San Pedro Pinula, Jalapa.
-- ▶️ **Probar demo:** https://kuckling.github.io/astro-clima/
-- Repo: https://github.com/kuckling/astro-clima
+### 2. Revisión humana
 
-### 📊 Comparador EBC vs INSIVUMEH
-Valida los datos de cualquier estación pública en ThingSpeak contra los datos oficiales de INSIVUMEH, con informe de validación en lenguaje sencillo.
-- ▶️ **Probar demo:** https://kuckling.github.io/comparador-EBC_Kuckling-Insivumeh/
-- Repo: https://github.com/kuckling/comparador-EBC_Kuckling-Insivumeh
+![Revisión humana](imagenes/02-revision-humana.png)
 
-### 🌡️ Estaciones meteorológicas EBC Kuckling
-Red de estaciones de bajo costo (ESP32 + BME280) en Cobán, Gualán, Teocinte y Esquipulas. Validadas contra INSIVUMEH: presión R 0.927 en 32 días en Cobán.
+Un revisor verifica los datos extraídos y aprueba el acta. El sistema advierte; la persona decide.
 
-### 🤖 Mano robótica ESP32 de bajo costo
-Mano robótica de 5 servos controlada por web.
-- Repo: https://github.com/kuckling/esp32-robotic-hand-low-cost
+### 3. Certificado en PDF con QR
 
-## Contacto
+![Certificado en PDF](imagenes/03-emision-qr.png)
 
-- LinkedIn: https://www.linkedin.com/in/marlon-alvarado-kuckling-311933201/
-- Correo: 2369007@eesj.edu.gt
+Al aprobarse, se emite el certificado en PDF real, con número correlativo y código QR.
+
+### 4. Verificación con QR
+
+![Verificación con QR](imagenes/04-certificado-pdf.png)
+
+Al escanear el código, cualquiera puede comprobar que el certificado es válido.
+
+### 5. Usuarios y roles
+
+![Usuarios y roles](imagenes/05-usuarios-roles.png)
+
+Solo el administrador crea y gestiona usuarios: Administrador, Operador y Revisor, cada uno con sus permisos. Las contraseñas nunca se muestran.
+
+## Base legal
+
+Diseñado bajo la Ley de Firmas Electrónicas de Guatemala (Decreto 47-2008): integridad por hash, trazabilidad en bitácora y aprobación por un revisor identificado.
+
+## Estado
+
+Proyecto en desarrollo y pruebas. Es también mi tema de tesis.
+
+## Autor
+
+**Marlon Estuardo Alvarado Kuckling** — Ingeniero Industrial (UVEG, México), estudiante de último año de Derecho, Guatemala.
+
+[LinkedIn](https://www.linkedin.com/in/marlon-alvarado-kuckling-311933201/)
+
+---
